@@ -1,0 +1,7 @@
+# OpenCASCADE Python bindings (STEP reader, B-rep kernel, tessellation).
+# Ships the OCCT libraries as wheels -- no system OCCT install needed.
+cadquery-ocp>=7.9
+
+# OpenUSD, pxr Python API only. Not Omniverse, not Isaac Sim: the authored
+# files are plain USD and open anywhere.
+usd-core>=25.0

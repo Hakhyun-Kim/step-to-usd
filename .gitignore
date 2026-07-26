@@ -1,0 +1,10 @@
+# generated artifacts -- everything here is reproducible from scripts/
+output/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
